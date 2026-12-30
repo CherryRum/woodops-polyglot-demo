@@ -1,0 +1,7 @@
+**/dist/
+**/bin/
+**/obj/
+**/__pycache__/
+.env*
+.DS_Store
+**/.stage.*/
